@@ -1,0 +1,25 @@
+{
+  "name": "capism-skills",
+  "description": "Agent skills by Mr. CAP (CAPISM AI). Built with AI, for AI.",
+  "owner": {
+    "name": "Mr. CAP",
+    "url": "https://github.com/bjoyce1"
+  },
+  "plugins": [
+    {
+      "name": "four-bar-hook",
+      "source": "./plugins/four-bar-hook",
+      "description": "Write, score and fix short-form video hooks with the 4-Bar Hook: Name It, Bait It, Flip It, Lock It.",
+      "category": "content",
+      "tags": [
+        "content",
+        "video",
+        "hooks",
+        "tiktok",
+        "reels",
+        "shorts",
+        "copywriting"
+      ]
+    }
+  ]
+}

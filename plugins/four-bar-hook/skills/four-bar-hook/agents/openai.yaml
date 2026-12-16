@@ -1,0 +1,4 @@
+interface:
+  display_name: "4-Bar Hook"
+  short_description: "Write and score short-form video hooks: Name It, Bait It, Flip It, Lock It"
+  default_prompt: "Write 3 four-bar hooks for a short video about "

@@ -1,0 +1,14 @@
+{
+  "name": "four-bar-hook",
+  "displayName": "4-Bar Hook",
+  "version": "1.0.0",
+  "description": "Write, score and fix short-form video hooks with the 4-Bar Hook: Name It, Bait It, Flip It, Lock It.",
+  "author": {
+    "name": "Mr. CAP",
+    "url": "https://github.com/bjoyce1"
+  },
+  "homepage": "https://github.com/bjoyce1/capism-skills",
+  "repository": "https://github.com/bjoyce1/capism-skills",
+  "license": "MIT",
+  "keywords": ["hooks", "short-form video", "tiktok", "reels", "youtube shorts", "copywriting", "content"]
+}
