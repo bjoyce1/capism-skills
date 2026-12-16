@@ -113,6 +113,7 @@ Built by **Mr. CAP** (Cornelius A. Pratt): Houston rapper, author of *The Art of
 
 Every CAPISM skill is made the same way: study a real method, put my own spin on it, use AI to turn it into something agents can run, test it, ship it free.
 
+- Portfolio (design, music, games and tech): [portfolio.mrcap.chatgpt.site](https://portfolio.mrcap.chatgpt.site/)
 - Artist site: [mrcap1.com](https://mrcap1.com)
 - Star or watch this repo to catch the next drop
 
